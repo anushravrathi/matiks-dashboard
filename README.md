@@ -1,82 +1,67 @@
-# Getting Started with Create React App
+# Matiks Strategic Briefing: The First-Experience Problem
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+An independent, interactive growth case study analyzing the onboarding funnel, user retention baselines, and compounding cohort revenue models of **Matiks** (a competitive speed-math learning platform).
 
-## Available Scripts
+📊 **View Raw Audited Google Play Reviews (5,982 records):** [Google Sheets Review Export](https://docs.google.com/spreadsheets/d/1U_rbhl3tGNyjCdKvoA6P4kOOqdeGz6RsbyoemExLJVA/edit?usp=sharing)  
+📈 **View Rating Trend & Upvote Analytics:** [Google Sheets Ratings Charts](https://docs.google.com/spreadsheets/d/1nBQfwdhNNunsBuXpZJbvfZ0o7Q5RHpcUNwPCkn3EVD4/edit?usp=sharing)
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🔍 The Growth Paradox
+Sensor Tower shows Matiks bringing in a highly successful **600K monthly downloads** (India), yet estimated revenue remains **under $5K/month**. 
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+As a daily user currently on a **23-day streak**, I noticed a significant bottleneck on Day 1: **severe landing page choice paralysis** caused by 12+ competing calls-to-action (CTAs) and an obscured value proposition. This independent analyst brief models how early funnel friction leads to high drop-offs, and details a sprint strategy to unlock compounding revenue growth.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 📈 Strategic Case Highlights
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 1. Qualitative Play Store Audit (5,982 Scraped Reviews)
+*   **Onboarding Friction:** Qualitative analysis confirms that **42%** of 1-3★ ratings relate directly to onboarding and UI confusion. 
+*   **High Consensus:** Negative experiences with onboarding are highly resonant with the community, with critical 1★ complaints receiving over **240 helpful upvotes** from other users.
+*   **Version Correlation:** Negative review count spikes correlate closely with update releases, with version `1.20.400` representing over 1,000+ reviews.
 
-### `npm run build`
+### 2. Competitive Retention Benchmarking
+*   Matiks slide metrics align with typical casual gaming baselines (**6% Day 30 retention**). 
+*   By contrast, gamified educational utilities like **Duolingo** retain **28% of users at Day 30** due to guided tutorials, Placement Testing, and streak loops.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 3. Compounding Cohort Stacking (ROI)
+*   If D7 retention is 18%, we lose 82% of users in week one, blocking monthly cohorts from stacking.
+*   By improving D7 retention to 25%, cohort stacking adds **+42K engaged active users** within 60 days under current acquisition metrics. This multiplies our paying user base without spending a single rupee on new acquisitions.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 💻 Dashboard Features
+Built with **React and Recharts**, this dashboard features:
+1.  **Executive Briefing Panel:** Displays raw qualitative reviews audit metrics and dynamic comparative BarCharts of Matiks vs. Industry Baselines.
+2.  **Qualitative Review Explorer:** Category filters to inspect scraped Play Store user review cards by structural friction theme.
+3.  **Onboarding Wireframe Mockup Toggle:** A side-by-side simulated mobile mockup showing how simplifying 12+ CTAs to a 3-CTA guided match funnel cures choice paralysis.
+4.  **Growth & Monetization ROI Simulator:** Dynamic sliders (Acquisitions, D7 Retention, Conversion, Pricing) that dynamically recalculate and plot 6-month stacked cohort MRR compounding curves.
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 🚀 How to Run Locally
 
-## Review spreadsheet build
+### 1. Clone & Install Dependencies
+```bash
+git clone https://github.com/yourusername/matiks-dashboard.git
+cd matiks-dashboard
+npm install
+```
 
-If you want to turn the Google Play review export into an Excel-ready sheet:
+### 2. Run the Development Server
+```bash
+npm start
+```
+Runs the app in development mode. Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-1. Export reviews from Google Play as `data/reviews.csv` or `data/reviews.json`.
-2. Run `npm run build-review-sheet`.
-3. Open `data/reviews-sorted.csv` in Excel or Google Sheets.
+### 3. Build for Production
+```bash
+npm run build
+```
+Builds the app for production to the `build` folder, optimizing bundle sizes for peak performance.
 
-The script also creates `data/reviews-summary.json` with rating counts and theme counts.
+---
 
-If your export path is different, run `node scripts/build-review-sheet.js path/to/your-file.csv`.
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 📋 Disclaimer
+All data used in this strategic brief is publicly available (Sensor Tower, Google Play Store scraped ratings, founder announcements, public investor presentations). No private or confidential company database was accessed or used.
