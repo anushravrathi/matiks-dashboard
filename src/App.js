@@ -214,7 +214,7 @@ export default function MatiksStrategicBrief() {
                 Matiks has achieved strong product-market fit in its core market (JEE/CAT students, competitive math enthusiasts). The retention crisis isn't a core product or gameplay problem—it's a <strong>first-experience problem.</strong>
               </p>
               <p style={{ fontSize: '14px', lineHeight: '1.6', color: '#475569', margin: '12px 0 0' }}>
-                New users land on a home screen containing **12+ different clickable buttons, no onboarding steps, and complex league systems** that create confusion. As a result, the majority of downloads abandon before completing their very first game.
+                New users land on a home screen containing <strong>12+ different clickable buttons, no onboarding steps, and complex league systems</strong> that create confusion. As a result, the majority of downloads abandon before completing their very first game.
               </p>
             </div>
             
@@ -224,7 +224,7 @@ export default function MatiksStrategicBrief() {
                 Matiks performs exactly like a standard casual game (low retention baseline) rather than an educational utility like <strong>Duolingo</strong>.
               </p>
               <p style={{ fontSize: '14px', lineHeight: '1.6', color: '#475569', margin: '12px 0 0' }}>
-                While Duolingo retains **28% of users at Day 30** due to excellent structured onboarding, Matiks slides to **6% Day 30 retention**, falling to baseline gaming averages.
+                While Duolingo retains <strong>28% of users at Day 30</strong> due to excellent structured onboarding, Matiks slides to <strong>6% Day 30 retention</strong>, falling to baseline gaming averages.
               </p>
             </div>
           </div>
@@ -641,7 +641,7 @@ export default function MatiksStrategicBrief() {
             <div className="glass-panel" style={{ padding: '20px', borderLeft: '3px solid #16a34a' }}>
               <h4 style={{ margin: '0 0 6px', color: '#16a34a', fontSize: '14px', fontWeight: 700 }}>Solution 3: Differentiation (The "Chess.com" Strategy)</h4>
               <p style={{ margin: 0, fontSize: '13px', lineHeight: 1.5, color: '#475569' }}>
-                Duolingo teaches math casually; Matiks is built for speed, performance, and competition. Matiks should own the **"mindsport" positioning in India** (partnerships with JEE/CAT coaching, sponsorships), framing itself as the **Chess.com of Math**.
+                Duolingo teaches math casually; Matiks is built for speed, performance, and competition. Matiks should own the <strong>"mindsport" positioning in India</strong> (partnerships with JEE/CAT coaching, sponsorships), framing itself as the <strong>Chess.com of Math</strong>.
               </p>
             </div>
           </div>
@@ -742,7 +742,7 @@ export default function MatiksStrategicBrief() {
               <div className="glass-panel" style={{ padding: '20px', flex: 1, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
                 <h4 style={{ margin: '0 0 8px', fontSize: '14px', fontWeight: 700, color: '#0f172a' }}>Why Retention Stack Matters</h4>
                 <p style={{ margin: 0, fontSize: '13px', color: '#475569', lineHeight: 1.5 }}>
-                  The sliders demonstrate compounding growth: improving Day 7 retention from 18% upwards allows successive monthly cohorts to stack instead of quickly leaking out. With the current inputs, Month 6 reaches **{(currentSimulatedActive / 1000).toFixed(0)}K monthly active users** producing **₹{currentSimulatedRevenue} Lakhs** monthly revenue.
+                  The sliders demonstrate compounding growth: improving Day 7 retention from 18% upwards allows successive monthly cohorts to stack instead of quickly leaking out. With the current inputs, Month 6 reaches <strong>{(currentSimulatedActive / 1000).toFixed(0)}K monthly active users</strong> producing <strong>₹{currentSimulatedRevenue} Lakhs</strong> monthly revenue.
                 </p>
               </div>
             </div>
