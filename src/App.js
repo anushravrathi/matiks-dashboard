@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { AreaChart, Area, BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer } from 'recharts';
+import { Analytics } from '@vercel/analytics/react';
 
 export default function MatiksStrategicBrief() {
   const [activeSection, setActiveSection] = useState('executive');
@@ -873,6 +874,7 @@ export default function MatiksStrategicBrief() {
           Disclaimer: All data used in this brief is publicly available (Sensor Tower, Google Play, press releases, industry reports). No private or confidential company data was accessed or used.
         </p>
       </div>
+      <Analytics />
     </div>
   );
 }

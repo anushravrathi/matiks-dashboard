@@ -1,8 +1,13 @@
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
+// Mock Vercel Analytics
+jest.mock('@vercel/analytics/react', () => ({
+  Analytics: () => null,
+}));
+
+test('renders Matiks Strategic Brief', () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  const headingElement = screen.getByText(/Matiks: The First-Experience Problem/i);
+  expect(headingElement).toBeInTheDocument();
 });
